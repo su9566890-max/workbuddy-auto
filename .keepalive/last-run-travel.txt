@@ -1,1 +1,1 @@
-2026-12-13 08:33:04 +0800 travel event=schedule action=claimed
+2026-12-14 03:25:40 +0800 travel event=schedule action=departed
